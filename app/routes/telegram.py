@@ -9,8 +9,8 @@ from pathlib import Path
 router = APIRouter(prefix="/telegram", tags=["Telegram Operations"])
 
 # --- CONFIG ---
-API_ID = int(os.getenv('TELEGRAM_API_ID', 37801379))
-API_HASH = os.getenv('TELEGRAM_API_HASH', 'e6c362149afcf16c1c10cb53b7cb984a')
+API_ID = int(os.getenv('TELEGRAM_API_ID', 37801))
+API_HASH = os.getenv('TELEGRAM_API_HASH', 'e6c362149afcf16c1c10cb5')
 APP_ENV = os.getenv('APP_ENV', 'development')
 
 N8N_WEBHOOK_DEV = os.getenv('N8N_WEBHOOK_DEV', 'https://n8n.asuransijasindo.co.id/webhook/telegram')
